@@ -1,0 +1,7 @@
+# Imports used by the notebooks: torch, numpy, h5py, matplotlib (+ Jupyter to run them).
+# Last run with Python 3.11, torch 2.x, numpy 2.0, h5py 3.15, matplotlib 3.10.
+torch>=2.0,<3
+numpy>=2.0,<3
+h5py>=3.0,<4
+matplotlib>=3.7,<4
+jupyter
